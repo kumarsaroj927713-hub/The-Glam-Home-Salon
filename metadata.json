@@ -1,0 +1,6 @@
+{
+  "name": "The Glam Home Salon",
+  "description": "Luxury home beauty, nail extensions, acrylics, lashes, and bridal services delivered directly to your doorstep in Lucknow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
